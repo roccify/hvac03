@@ -1,0 +1,70 @@
+---
+import content from '../data/content.json';
+const testimonials = content.testimonials;
+---
+
+<section class="py-16 md:py-24 overflow-hidden" style="background: var(--navy);">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <!-- Header row -->
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 mb-12 reveal">
+      <div>
+        <div class="section-label mb-4" style="color: rgba(232,160,32,0.6);">Client Feedback</div>
+        <h2 class="font-display text-white leading-none" style="font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; letter-spacing: -0.02em;">
+          What Our<br/>Clients Say
+        </h2>
+      </div>
+      <!-- Star rating summary -->
+      <div class="flex items-center gap-3 lg:self-end">
+        <div class="flex gap-1">
+          {Array.from({ length: 5 }).map(() => (
+            <svg class="w-5 h-5 fill-current" style="color: var(--gold);" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+          ))}
+        </div>
+        <span class="text-white font-bold text-lg">4.9</span>
+        <span class="text-gray-400 text-sm">average rating</span>
+      </div>
+    </div>
+
+    <!-- CSS scroll-snap carousel: native swipe on mobile, 3-up on desktop -->
+    <div class="testimonial-track reveal">
+      {testimonials.map((t) => (
+        <div class="testimonial-slide">
+          <div class="h-full flex flex-col p-7 border" style="background: rgba(255,255,255,0.04); border-color: rgba(232,160,32,0.15);">
+
+            <!-- Stars -->
+            <div class="flex gap-1 mb-5">
+              {Array.from({ length: t.rating }).map(() => (
+                <svg class="w-4 h-4 fill-current" style="color: var(--gold);" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
+              ))}
+            </div>
+
+            <!-- Quote -->
+            <p class="text-gray-200 leading-relaxed flex-1 mb-6 text-base" style="font-weight: 300;">
+              "{t.text}"
+            </p>
+
+            <!-- Attribution -->
+            <div class="flex items-center gap-3 pt-5 border-t" style="border-color: rgba(255,255,255,0.08);">
+              <div class="w-9 h-9 flex items-center justify-center font-display flex-shrink-0" style="background: var(--gold); color: var(--navy); font-size: 1rem; font-weight: 800;">
+                {t.name.charAt(0)}
+              </div>
+              <div>
+                <div class="font-semibold text-white text-sm">{t.name}</div>
+                <div class="text-gray-500 text-xs mt-0.5">{t.location}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- Scroll hint on mobile -->
+    <p class="text-center text-gray-600 text-xs mt-4 md:hidden">Swipe to see more</p>
+
+  </div>
+</section>

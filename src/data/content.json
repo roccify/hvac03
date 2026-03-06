@@ -1,0 +1,614 @@
+{
+  "_INSTRUCTIONS": "REPLACE ALL DEMO DATA BELOW WITH CLIENT INFO. Business name, phone, email, address, hours, services, testimonials, FAQ, images -- everything must be customized. Delete this field when done.",
+  "businessName": "Summit Climate Solutions",
+  "shortName": "Summit",
+  "tagline": "Mesa's Trusted HVAC Specialists Since 2011",
+  "accentColor": "red",
+  "foundedYear": 2011,
+  "contact": {
+    "phoneDisplay": "(480) 935-2176",
+    "phoneClick": "tel:+14809352176",
+    "email": "info@summitclimateaz.com",
+    "address": "843 W Southern Ave, Mesa, AZ 85210",
+    "mapCaption": "Proudly serving Mesa and surrounding areas",
+    "serviceArea": "Mesa, AZ and nearby towns including Gilbert, Chandler, Tempe, and Queen Creek",
+    "googleMapsEmbed": "https://maps.google.com/maps?q=843+W+Southern+Ave,+Mesa,+AZ+85210&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "mapEmbed": "https://maps.google.com/maps?q=843+W+Southern+Ave,+Mesa,+AZ+85210&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    "serviceAreaList": [
+      "Mesa, AZ",
+      "Chandler, AZ",
+      "Gilbert, AZ",
+      "Tempe, AZ",
+      "Scottsdale, AZ"
+    ]
+  },
+  "hours": {
+    "weekdays": "Mon-Fri: 7:00 AM - 6:00 PM",
+    "saturday": "Sat: 8:00 AM - 3:00 PM",
+    "sunday": "Sun: Emergency Only"
+  },
+  "social": {
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com",
+    "google": "https://google.com",
+    "yelp": "https://yelp.com"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services",
+      "dropdown": true
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "heroes": {
+    "home": {
+      "headline": "Mesa's HVAC Experts Beat the Heat",
+      "subheadline": "Licensed, NATE-certified technicians serving Mesa and the East Valley since 2011. AC installation, repair, and maintenance built for Arizona's extreme climate.",
+      "ctaPrimary": {
+        "label": "Get a Free Quote",
+        "href": "/contact"
+      },
+      "ctaSecondary": {
+        "label": "Call (480) 935-2176",
+        "href": "tel:+14809352176"
+      },
+      "image": {
+        "url": "/images/hero-home.jpg",
+        "alt": "HVAC technician servicing an air conditioning unit on an Arizona rooftop",
+        "fallback": "linear-gradient(135deg, #1a0000 0%, #3D0C11 100%)"
+      }
+    },
+    "services": {
+      "headline": "Our HVAC Services",
+      "subheadline": "Complete heating and cooling solutions for homes and businesses across the East Valley.",
+      "image": {
+        "url": "/images/hero-services.jpg",
+        "alt": "Summit Climate Solutions HVAC technician on a commercial rooftop in Mesa",
+        "fallback": "linear-gradient(135deg, #1a0000 0%, #3D0C11 100%)"
+      }
+    },
+    "about": {
+      "headline": "About Summit Climate Solutions",
+      "subheadline": "Locally owned since 2011. NATE-certified. Built on honest diagnostics and transparent pricing.",
+      "image": {
+        "url": "/images/hero-about.jpg",
+        "alt": "Summit Climate Solutions team in front of their Mesa service vehicles",
+        "fallback": "linear-gradient(135deg, #1a0000 0%, #3D0C11 100%)"
+      }
+    },
+    "contact": {
+      "headline": "Get in Touch",
+      "subheadline": "Ready to schedule service or get a free quote? We respond within one business day.",
+      "image": {
+        "url": "/images/hero-contact.jpg",
+        "alt": "Summit Climate Solutions technician reviewing system details with a Mesa homeowner",
+        "fallback": "linear-gradient(135deg, #1a0000 0%, #3D0C11 100%)"
+      }
+    }
+  },
+  "socialProof": [
+    {
+      "text": "14+ Years Serving Mesa",
+      "icon": "star"
+    },
+    {
+      "text": "AZ ROC Licensed & Insured",
+      "icon": "shield"
+    },
+    {
+      "text": "1,200+ Systems Installed",
+      "icon": "trophy"
+    },
+    {
+      "text": "Free Estimates",
+      "icon": "dollar"
+    }
+  ],
+  "intro": {
+    "text": "Most HVAC companies treat Arizona like any other market. We don't. Summit Climate Solutions was built specifically for desert heat -- high-SEER systems, energy-efficient retrofits, and technicians who understand what 115-degree summers do to your equipment. No subcontractors. No surprise fees. Just licensed work done right."
+  },
+  "homepageServiceIds": [
+    "ac-installation",
+    "ac-repair",
+    "hvac-maintenance",
+    "ductwork-inspection",
+    "smart-thermostat",
+    "furnace-installation"
+  ],
+  "howItWorks": {
+    "headline": "How It Works",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Schedule Your Free Diagnostic",
+        "description": "Call or submit a quote request online. We'll confirm a same-day or next-day appointment window that fits your schedule -- no all-day waiting."
+      },
+      {
+        "number": "02",
+        "title": "We Diagnose and Explain",
+        "description": "Our NATE-certified technician performs a full system evaluation and explains exactly what's happening -- in plain language, with transparent pricing before any work begins."
+      },
+      {
+        "number": "03",
+        "title": "Fast, Clean Installation or Repair",
+        "description": "We complete the work efficiently, test everything before we leave, and leave your property cleaner than we found it. Most repairs are done same visit."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "ac-installation",
+      "name": "AC Installation",
+      "shortDescription": "High-SEER air conditioning systems installed by Arizona-licensed technicians.",
+      "icon": "bolt",
+      "image": {
+        "url": "/images/svc-panel.jpg",
+        "alt": "New high-efficiency AC unit installed at a Mesa residential home",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "When an aging AC system can no longer keep up with an Arizona summer, it stops being an inconvenience and becomes a genuine health risk. Systems older than 10-12 years typically run at 8-10 SEER efficiency -- less than half the output of modern units at the same energy cost.",
+        "Uneven cooling across rooms, skyrocketing summer utility bills, and systems that cycle on constantly without ever reaching the set temperature are all signs that a replacement will save more money long-term than continued repairs.",
+        "Purchasing a replacement unit online or from a big-box store might seem like a shortcut, but units installed without proper load calculation, ductwork evaluation, or local permitting often void manufacturer warranties and fail to meet Arizona energy code requirements."
+      ],
+      "solution": [
+        "We begin every installation with a Manual J load calculation -- the industry-standard method for correctly sizing an AC system to your specific home or building. An oversized unit short-cycles and fails early. An undersized unit never catches up. Correct sizing is the single most important factor in long-term performance.",
+        "We install high-SEER rated units from trusted manufacturers, optimized for extreme heat climates. Every installation includes ductwork evaluation, refrigerant line inspection, thermostat integration, and a full post-install performance test before we leave the property.",
+        "All installations are completed by our in-house licensed technicians -- no subcontractors. This means consistent quality, clear accountability, and full manufacturer warranty protection on every system we install."
+      ],
+      "benefits": [
+        "Lower cooling costs with high-SEER energy-efficient systems",
+        "Even, reliable cooling throughout your home or building",
+        "Full manufacturer warranties honored and documented",
+        "Arizona-licensed installation with permit pulled on required jobs"
+      ],
+      "keywords": [
+        "ac installation mesa az",
+        "air conditioning install gilbert",
+        "hvac unit install chandler",
+        "new ac system arizona"
+      ]
+    },
+    {
+      "id": "ac-repair",
+      "name": "AC Repair",
+      "shortDescription": "Same-day diagnostics and repair for residential and commercial AC systems.",
+      "icon": "wrench",
+      "image": {
+        "url": "/images/svc-emergency.jpg",
+        "alt": "Summit Climate Solutions technician repairing an AC condenser unit in Mesa",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "A broken AC in Mesa during summer is not a minor issue -- indoor temperatures can climb to dangerous levels within hours. AC units blowing warm air, systems that won't start, frequent short-cycling, or unusual noises are all signs of problems that will worsen without intervention.",
+        "Many repair companies charge a basic visit fee, take a quick look, and recommend full replacement without thorough diagnostics. This costs homeowners thousands in unnecessary replacements when targeted repairs would have resolved the issue.",
+        "Refrigerant leaks are particularly common in older systems exposed to intense Arizona sun. Without proper leak detection equipment, a technician may simply recharge the refrigerant -- a temporary fix that masks the real problem and creates recurring costs."
+      ],
+      "solution": [
+        "Our technicians carry digital multimeters, refrigerant leak detectors, thermal imaging cameras, and a comprehensive inventory of OEM replacement parts on every service vehicle. Most common repairs -- capacitors, contactors, refrigerant recharge with leak seal, blower motors -- are completed on the first visit.",
+        "We perform a full system diagnostic before recommending any repair. You receive a written explanation of the problem, the recommended fix, and the cost before we begin. No surprise charges. No pressure to upgrade when a repair is the right call.",
+        "For commercial clients and HVAC maintenance plan members, we offer priority scheduling for emergency repairs -- with a technician dispatched the same day for active system failures."
+      ],
+      "benefits": [
+        "Same-day service for most AC failures in the Mesa area",
+        "Full diagnostic before any repair recommendation",
+        "OEM parts carried on every service vehicle",
+        "Priority emergency response for maintenance plan members"
+      ],
+      "keywords": [
+        "ac repair mesa az",
+        "air conditioning fix chandler",
+        "hvac troubleshooting gilbert",
+        "emergency ac service arizona"
+      ]
+    },
+    {
+      "id": "hvac-maintenance",
+      "name": "HVAC Maintenance Plans",
+      "shortDescription": "Preventive maintenance packages for consistent, efficient performance year-round.",
+      "icon": "clipboard",
+      "image": {
+        "url": "/images/svc-compliance.jpg",
+        "alt": "HVAC technician performing a preventive maintenance inspection in Chandler",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "HVAC systems that aren't maintained regularly lose efficiency every season. Dirty coils, clogged filters, and uncalibrated refrigerant levels cause systems to work harder, use more energy, and fail earlier -- often at the worst possible time, in the middle of an Arizona summer.",
+        "Most system failures are preventable. Capacitors, contactors, and blower components show clear signs of wear long before they fail completely. A trained technician who inspects a system twice a year will catch these issues while parts and repairs are still inexpensive.",
+        "Poor indoor air quality is another hidden consequence of unmaintained systems. Dusty coils, neglected filters, and uncleaned ductwork recirculate allergens, dust, and pollutants throughout your home or business continuously."
+      ],
+      "solution": [
+        "Our tiered maintenance plans include biannual tune-ups timed for spring and fall -- before each heavy-use season. Each visit covers coil cleaning, filter inspection and replacement, refrigerant level check, electrical connection tightening, thermostat calibration, and full system performance reporting.",
+        "Commercial clients receive detailed maintenance logs and compliance tracking -- useful for property managers, insurance documentation, and lease requirements. We track every visit, every finding, and every repair in one organized record.",
+        "Plan members receive priority scheduling for repairs, discounted service call rates, and early heads-up when components are approaching the end of their service life -- so you can plan replacements on your terms, not under emergency pressure."
+      ],
+      "benefits": [
+        "Fewer unexpected breakdowns and costly emergency repairs",
+        "Lower energy bills through consistently clean, tuned systems",
+        "Priority scheduling and discounted repair rates for plan members",
+        "Detailed maintenance records for commercial compliance"
+      ],
+      "keywords": [
+        "hvac maintenance mesa",
+        "ac service plan gilbert",
+        "heating cooling tune up chandler",
+        "air conditioning maintenance arizona"
+      ]
+    },
+    {
+      "id": "ductwork-inspection",
+      "name": "Ductwork Inspection & Sealing",
+      "shortDescription": "Diagnose airflow problems and seal duct leaks to improve system efficiency.",
+      "icon": "wind",
+      "image": {
+        "url": "/images/svc-design.jpg",
+        "alt": "HVAC technician performing duct inspection and sealing in a Mesa home",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "The average Arizona home loses 20-30% of conditioned air through duct leaks before it ever reaches the living space. Hot spots in rooms far from the unit, high utility bills despite a functioning AC, and visible dust buildup near vents are all classic signs of a compromised duct system.",
+        "Many older homes in the East Valley have duct systems that were undersized for the original build or have developed leaks and disconnections over years of thermal expansion in extreme heat. These problems can't be solved by upgrading the AC unit alone -- a new system attached to leaky ducts still performs poorly.",
+        "Dust and allergens enter the air supply through duct leaks, reducing indoor air quality and placing additional strain on the filtration system. This is a particular concern for households with allergy sufferers or respiratory conditions."
+      ],
+      "solution": [
+        "We use blower door testing and smoke pencils to precisely locate leaks and measure the total air loss in your duct system. This gives us a clear picture of the problem before recommending any work -- and a measurable benchmark to verify improvement after sealing.",
+        "Professional duct sealing is applied to all identified leak points using aerosol sealant and mastic compounds -- methods that hold up to Arizona's extreme temperature swings. For older homes, we also assess whether insulation upgrades are needed to prevent thermal loss in attic duct runs.",
+        "After sealing, we perform an air balancing test to confirm that conditioned air is reaching all areas of the property evenly. Most clients report immediate improvement in room-to-room temperature consistency and measurable reductions in energy bills within the first billing cycle."
+      ],
+      "benefits": [
+        "Balanced air distribution -- no more hot and cold spots",
+        "Measurable reduction in energy use after sealing",
+        "Improved indoor air quality by eliminating unfiltered air entry",
+        "Optional duct insulation upgrade for attic runs"
+      ],
+      "keywords": [
+        "duct sealing mesa",
+        "airflow inspection chandler",
+        "hvac duct repair gilbert",
+        "home energy efficiency arizona"
+      ]
+    },
+    {
+      "id": "smart-thermostat",
+      "name": "Smart Thermostat Installation",
+      "shortDescription": "Professional Nest, Ecobee, and smart thermostat installation with full setup.",
+      "icon": "settings",
+      "image": {
+        "url": "/images/svc-ev.jpg",
+        "alt": "Smart thermostat installed and configured in a Mesa home by Summit Climate Solutions",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "Older manual or programmable thermostats don't track energy usage, can't be adjusted remotely, and often have programming interfaces that are confusing enough that most homeowners leave them on a single setting year-round. In Arizona's climate, this means paying to cool an empty house all day.",
+        "Smart thermostats from Nest, Ecobee, and other manufacturers offer significant energy savings through automatic scheduling, occupancy detection, and remote control -- but only when installed correctly. Incorrect wiring or incompatible system configurations are common DIY pitfalls that result in failed installations or improper HVAC operation.",
+        "Many homes, particularly those with two-stage systems, heat pumps, or multi-zone configurations, require an HVAC technician with electrical skills to correctly configure a smart thermostat. A general handyman or unlicensed installer may not recognize system incompatibilities that can void equipment warranties."
+      ],
+      "solution": [
+        "We assess your existing HVAC system wiring and configuration before recommending a smart thermostat model. Not every thermostat is compatible with every system -- particularly heat pumps, multi-stage units, and zoned systems -- and we identify the right fit before purchase if you haven't already selected a model.",
+        "Installation includes proper wiring, C-wire installation if required, Wi-Fi network connection, full app setup on your devices, and a walk-through of the scheduling and automation features. We don't hand you a manual and leave -- we make sure you know how to use it.",
+        "For commercial clients and multi-zone residential properties, we also offer home zoning configuration -- dividing your property into independently controlled temperature zones to eliminate the inefficiency of conditioning unused spaces."
+      ],
+      "benefits": [
+        "Remote temperature control from anywhere via smartphone",
+        "Automatic scheduling reduces energy use during unoccupied hours",
+        "Compatible with Nest, Ecobee, Honeywell, and most major brands",
+        "Full app setup and hands-on tutorial included with every install"
+      ],
+      "keywords": [
+        "smart thermostat install mesa",
+        "nest thermostat setup gilbert",
+        "ecobee installation chandler",
+        "wifi thermostat arizona"
+      ]
+    },
+    {
+      "id": "furnace-installation",
+      "name": "Furnace Installation",
+      "shortDescription": "Gas and electric furnace installation for reliable desert heating.",
+      "icon": "flame",
+      "image": {
+        "url": "/images/svc-lighting.jpg",
+        "alt": "New furnace installed and tested in a Tempe home by Summit Climate Solutions",
+        "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+      },
+      "problem": [
+        "Arizona winters are short but cold -- overnight lows in Mesa regularly drop into the mid-30s from December through February. An aging furnace that struggles to maintain temperature, experiences frequent pilot light failures, or drives heating bills higher each season is no longer doing its job efficiently.",
+        "Gas furnaces over 15 years old typically operate at 60-70% efficiency -- meaning nearly a third of the energy you pay for is lost. Modern high-efficiency units operate at 95%+ AFUE, dramatically reducing heating costs even given Arizona's shorter heating season.",
+        "Furnace installations carry safety stakes that other HVAC work doesn't. Improper gas line connections, combustion air misconfigurations, and inadequate CO safety testing can create dangerous situations. This is work that requires a licensed HVAC contractor with gas safety certification."
+      ],
+      "solution": [
+        "We install gas and electric furnaces rated for desert climates -- sized correctly for your home using load calculations, not guesswork. Every gas installation includes combustion safety testing, CO detector verification, and full integration with your existing thermostat and duct system.",
+        "Our technicians hold Arizona ROC licensing and EPA certification. All gas work is performed to code, with permits pulled on jobs requiring inspection. We test the full system -- heating output, thermostat response, and safety shutoffs -- before the installation is considered complete.",
+        "We also handle old furnace removal, including disconnection and disposal. Optional smart thermostat bundle available to pair with your new system for maximum efficiency and remote control convenience."
+      ],
+      "benefits": [
+        "Reliable heating through Arizona winter nights",
+        "High-efficiency units reduce seasonal heating costs",
+        "Combustion safety testing and CO verification on every install",
+        "Code-compliant gas line work with permit pulled where required"
+      ],
+      "keywords": [
+        "furnace install mesa az",
+        "heating replacement chandler",
+        "electric furnace gilbert",
+        "hvac heater installation arizona"
+      ]
+    }
+  ],
+  "whyChooseUs": [
+    {
+      "icon": "shield",
+      "text": "AZ ROC Licensed & Fully Insured"
+    },
+    {
+      "icon": "check",
+      "text": "NATE-Certified Technicians"
+    },
+    {
+      "icon": "document",
+      "text": "Transparent Flat-Rate Pricing"
+    },
+    {
+      "icon": "star",
+      "text": "In-House Team, No Subcontractors"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Our 15-year-old AC gave out in July. Summit had a technician here the same afternoon, diagnosed the issue, and had us cooling again by evening. Didn't try to upsell a full replacement when a repair was the right answer.",
+      "name": "Karen M.",
+      "location": "Mesa, AZ",
+      "rating": 5
+    },
+    {
+      "text": "They replaced two aging units in our commercial building and handled all the permitting. Coordinated around our business hours, passed inspection on the first visit. Professional from start to finish.",
+      "name": "Tom B.",
+      "location": "Chandler, AZ",
+      "rating": 5
+    },
+    {
+      "text": "I've used Summit for three years on a maintenance plan. They've caught two capacitor failures before they turned into emergency calls. Worth every dollar for the peace of mind alone.",
+      "name": "Linda S.",
+      "location": "Gilbert, AZ",
+      "rating": 5
+    }
+  ],
+  "ctaBanner": {
+    "headline": "Ready to Beat the Arizona Heat?",
+    "subheadline": "NATE-certified technicians. Free estimates. Transparent pricing. Serving Mesa, Gilbert, Chandler, Tempe, and Queen Creek.",
+    "ctaPrimary": {
+      "label": "Get a Free Quote",
+      "href": "/contact"
+    },
+    "ctaSecondary": {
+      "label": "Call (480) 935-2176",
+      "href": "tel:+14809352176"
+    },
+    "image": {
+      "url": "/images/cta-banner.jpg",
+      "alt": "Summit Climate Solutions HVAC technician completing a rooftop installation at sunset in Mesa",
+      "fallback": "linear-gradient(135deg, #1a0000 0%, #3D0C11 100%)"
+    }
+  },
+  "about": {
+    "originStory": [
+      "Summit Climate Solutions started in 2011 with one goal: build an HVAC company that actually knew Arizona. Not a franchise following national procedures, but a local team that understood what extreme desert heat does to equipment, how to size systems for Maricopa County summers, and what homeowners and business owners here actually need.",
+      "What began with residential service calls across Mesa grew into a full operation serving both homes and commercial properties throughout the East Valley. That growth came entirely from referrals -- customers who saw the difference between honest diagnostics and pressure-based sales, and passed the name along.",
+      "Today, Summit is a team of NATE-certified HVAC technicians serving Mesa, Gilbert, Chandler, Tempe, and Queen Creek. We're locally owned, Arizona ROC licensed, and EPA Section 608 certified. We plan to keep doing this work the right way."
+    ],
+    "storyImage": {
+      "url": "/images/about-story.jpg",
+      "alt": "Summit Climate Solutions founder reviewing HVAC system plans on a Mesa job site",
+      "fallback": "linear-gradient(135deg, #3D0C11 0%, #C0152A 100%)"
+    },
+    "team": {
+      "headline": "The People Behind Summit",
+      "members": [
+        {
+          "name": "Marcus Rivera",
+          "role": "Founder & Lead Technician",
+          "bio": "Mesa native with 20+ years in HVAC. NATE-certified, EPA-licensed. Started Summit to bring honest, accountable service back to the Valley."
+        },
+        {
+          "name": "Daniel Okafor",
+          "role": "Senior HVAC Technician",
+          "bio": "12 years field experience specializing in commercial systems and ductwork. Chandler High grad, still lives in the neighborhood he serves."
+        },
+        {
+          "name": "Sofia Reyes",
+          "role": "Service Coordinator",
+          "bio": "The voice you hear when you call. Sofia manages scheduling, follow-ups, and makes sure every job closes with a happy customer."
+        }
+      ]
+    },
+    "credentials": {
+      "headline": "Certified & Licensed",
+      "items": [
+        {
+          "emoji": "\ud83c\udfdb\ufe0f",
+          "title": "AZ ROC License",
+          "description": "#318204 \u2014 Arizona Registrar of Contractors"
+        },
+        {
+          "emoji": "\u2744\ufe0f",
+          "title": "EPA Section 608",
+          "description": "Universal certification for refrigerant handling"
+        },
+        {
+          "emoji": "\u2b50",
+          "title": "NATE Certified",
+          "description": "North American Technician Excellence"
+        },
+        {
+          "emoji": "\ud83d\udee1\ufe0f",
+          "title": "Fully Insured",
+          "description": "General liability + workers compensation"
+        }
+      ]
+    },
+    "quickFacts": [
+      {
+        "number": "14+",
+        "label": "Years in Business"
+      },
+      {
+        "number": "1,200+",
+        "label": "Systems Installed"
+      },
+      {
+        "number": "5",
+        "label": "Cities Served"
+      },
+      {
+        "number": "4.9",
+        "label": "Average Rating"
+      }
+    ],
+    "story": {
+      "headline": "Built in the Desert,\nBuilt to Last",
+      "paragraphs": [
+        "Summit Climate Solutions was founded in 2011 by Marcus Rivera, a Mesa native who spent a decade as an HVAC technician before going out on his own. He saw too many homeowners getting overcharged or strung along by large corporate service companies with no real accountability.",
+        "Today Summit is a team of 12 certified technicians serving Mesa, Chandler, Gilbert, Tempe, and Scottsdale. Every technician is a direct employee \u2014 never a subcontractor. We hold an Arizona ROC license, EPA Section 608 certification, and every tech maintains active NATE certification.",
+        "We answer the phone when it rings. We show up when we say we will. And we stand behind every installation and repair with a 2-year labor warranty."
+      ]
+    },
+    "facts": {
+      "headline": "Summit by the Numbers",
+      "items": [
+        {
+          "number": "14+",
+          "label": "Years in Business"
+        },
+        {
+          "number": "1,200+",
+          "label": "Systems Installed"
+        },
+        {
+          "number": "12",
+          "label": "Certified Techs"
+        },
+        {
+          "number": "4.9",
+          "label": "Average Rating"
+        }
+      ]
+    }
+  },
+  "contactForm": {
+    "contactEmail": "info@summitclimateaz.com",
+    "heading": "Request a Free Quote",
+    "subheading": "Tell us about your HVAC system or project and we will get back to you within one business day.",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Describe your HVAC issue or project"
+    },
+    "submitLabel": "Send Message"
+  },
+  "seo": {
+    "home": {
+      "title": "Summit Climate Solutions | HVAC Services in Mesa, AZ",
+      "description": "Licensed HVAC services in Mesa, AZ. AC installation, repair, maintenance plans, duct sealing, smart thermostats, and furnace installation. NATE-certified technicians serving Mesa, Gilbert, Chandler, and Tempe.",
+      "ogImage": "/images/hero-home.jpg"
+    },
+    "services": {
+      "title": "HVAC Services | Summit Climate Solutions - Mesa, AZ",
+      "description": "Full HVAC services in Mesa, AZ: AC installation, same-day repair, maintenance plans, duct sealing, smart thermostat setup, and furnace installation for homes and businesses.",
+      "ogImage": "/images/hero-services.jpg"
+    },
+    "about": {
+      "title": "About Us | Summit Climate Solutions - Mesa, AZ",
+      "description": "Locally owned since 2011. Learn about Summit Climate Solutions, our NATE-certified team, and why Mesa homeowners and businesses trust us with their HVAC systems.",
+      "ogImage": "/images/hero-about.jpg"
+    },
+    "contact": {
+      "title": "Contact Us | Summit Climate Solutions - Mesa, AZ",
+      "description": "Request HVAC service from Summit Climate Solutions in Mesa, AZ. Call (480) 935-2176 or fill out our contact form for a free estimate.",
+      "ogImage": "/images/hero-contact.jpg"
+    }
+  },
+  "footer": {
+    "copyright": "Summit Climate Solutions. All rights reserved."
+  },
+  "gallery": [
+    {
+      "url": "/images/work-1.jpg",
+      "alt": "High-efficiency AC system installation at a Mesa residential property"
+    },
+    {
+      "url": "/images/work-2.jpg",
+      "alt": "Commercial rooftop HVAC unit replacement in Chandler"
+    },
+    {
+      "url": "/images/work-3.jpg",
+      "alt": "Ductwork inspection and sealing completed in a Gilbert home"
+    },
+    {
+      "url": "/images/work-4.jpg",
+      "alt": "Smart thermostat installation with app setup in a Tempe home"
+    },
+    {
+      "url": "/images/work-5.jpg",
+      "alt": "HVAC maintenance plan service call -- coil cleaning and system inspection"
+    },
+    {
+      "url": "/images/work-6.jpg",
+      "alt": "New furnace installation and combustion safety testing in Mesa"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does a new AC system cost in Mesa?",
+      "answer": "The cost depends on system size, efficiency rating, and whether ductwork modifications are needed. We provide free on-site estimates with written pricing before any work begins. Most residential central AC replacements in Mesa range from $4,500 to $9,000 installed -- significantly less than the long-term cost of repairing an aging inefficient system every season."
+    },
+    {
+      "question": "How quickly can you respond to an AC failure?",
+      "answer": "We offer same-day service for AC failures during business hours in Mesa and the East Valley. For after-hours emergencies on weekends, we have technicians available. HVAC maintenance plan members receive priority dispatch -- first in line when we're handling high-demand periods like peak summer."
+    },
+    {
+      "question": "Are you licensed and insured in Arizona?",
+      "answer": "Yes. We hold Arizona ROC License #318204, carry EPA Section 608 Certification, and maintain general liability insurance. Our technicians are NATE-certified -- the nationally recognized standard for HVAC professional competency. We're happy to provide documentation on request."
+    },
+    {
+      "question": "Do you work on both residential and commercial HVAC?",
+      "answer": "Yes. We serve homeowners, property managers, office buildings, restaurants, warehouses, and retail stores throughout Maricopa County. Commercial clients receive dedicated maintenance tracking and documentation -- useful for property management records and lease compliance."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve Mesa and the surrounding East Valley including Gilbert, Chandler, Tempe, and Queen Creek. If you're in Maricopa County and not sure if we cover your area, give us a call -- we're happy to confirm."
+    },
+    {
+      "question": "What's included in your HVAC maintenance plans?",
+      "answer": "Our plans include biannual tune-ups (spring and fall), coil cleaning, filter inspection and replacement, refrigerant level check, electrical connection tightening, thermostat calibration, and a written performance report. Plan members also receive priority scheduling and discounted service call rates."
+    }
+  ],
+  "serviceArea": {
+    "headline": "Serving the East Valley",
+    "subheadline": "Licensed HVAC services for homes and businesses throughout Maricopa County.",
+    "cities": [
+      "Mesa",
+      "Gilbert",
+      "Chandler",
+      "Tempe",
+      "Queen Creek",
+      "Scottsdale",
+      "Ahwatukee",
+      "Apache Junction",
+      "Gold Canyon",
+      "San Tan Valley"
+    ]
+  }
+}

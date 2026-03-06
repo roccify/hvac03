@@ -1,0 +1,31 @@
+---
+import content from '../data/content.json';
+const { headline, steps } = content.howItWorks;
+---
+
+<section class="py-14 md:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <div class="section-label text-gray-400 mb-4 reveal">The Process</div>
+    <h2 class="font-display leading-none mb-12 reveal reveal-delay-1" style="font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; letter-spacing: -0.02em;">
+      {headline}
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-gray-200">
+      {steps.map((step, i) => (
+        <div class={`bg-white p-8 md:p-10 group hover:bg-amber-50 transition-colors reveal reveal-delay-${i+1}`}>
+          <!-- Big decorative number -->
+          <div class="font-display leading-none mb-5 select-none" style="font-size: 5rem; font-weight: 800; letter-spacing: -0.03em; color: #e8e0d0;">
+            {step.number}
+          </div>
+          <div class="w-10 h-0.5 mb-5" style="background: var(--gold);"></div>
+          <h3 class="font-display text-gray-900 mb-3 leading-tight" style="font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em;">
+            {step.title}
+          </h3>
+          <p class="text-gray-500 leading-relaxed text-sm">{step.description}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

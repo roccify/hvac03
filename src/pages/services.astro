@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ServiceDetail from '../components/ServiceDetail.astro';
+import ServiceArea from '../components/ServiceArea.astro';
+import CTA from '../components/CTA.astro';
+import content from '../data/content.json';
+
+const h = content.heroes.services;
+---
+
+<Layout
+  title={content.seo.services.title}
+  description={content.seo.services.description}
+  page="services"
+>
+  <Hero
+    headline={h.headline}
+    subheadline={h.subheadline}
+    image={h.image}
+    tall={false}
+  />
+  {content.services.map((service) => (
+    <ServiceDetail service={service} />
+  ))}
+  <ServiceArea />
+  <CTA />
+</Layout>

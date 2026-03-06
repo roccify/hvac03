@@ -1,0 +1,38 @@
+---
+import content from '../data/content.json';
+const gallery = content.gallery || [];
+const showGallery = gallery.length > 0;
+---
+
+{showGallery && (
+  <section class="py-12 md:py-18 bg-white">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="section-label text-gray-400 mb-4 reveal">Portfolio</div>
+      <h2 class="font-display leading-none mb-8 reveal reveal-delay-1" style="font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; letter-spacing: -0.02em;">
+        Our Work
+      </h2>
+
+      <!-- grid-cols-2 mobile, 3 desktop -->
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5">
+        {gallery.map((item, i) => (
+          <div class={`group overflow-hidden bg-gray-100 reveal reveal-delay-${(i % 3) + 1}`}>
+            <div class="relative overflow-hidden" style="padding-bottom: 70%;">
+              <img
+                src={item.url}
+                alt={item.alt}
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+              <!-- Gold sweep on hover -->
+              <div class="absolute bottom-0 left-0 right-0 h-0.5 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" style="background: var(--gold);"></div>
+              <!-- Navy overlay on hover -->
+              <div class="absolute inset-0 opacity-0 group-hover:opacity-30 transition-opacity duration-300" style="background: var(--navy);"></div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+)}

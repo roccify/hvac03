@@ -1,0 +1,358 @@
+---
+import content from '../data/content.json';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  ogImage?: string;
+  page: 'home' | 'services' | 'about' | 'contact';
+}
+
+const { title, description, ogImage, page } = Astro.props;
+const siteUrl = Astro.url.origin;
+const currentUrl = Astro.url.href;
+const firstLetter = content.shortName.charAt(0);
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "HVACBusiness",
+  "name": content.businessName,
+  "image": content.heroes.home.image.url,
+  "telephone": content.contact.phoneClick.replace('tel:', ''),
+  "email": content.contact.email,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "843 W Southern Ave",
+    "addressLocality": "Mesa",
+    "addressRegion": "AZ",
+    "postalCode": "85210",
+    "addressCountry": "US"
+  },
+  "url": siteUrl,
+  "areaServed": content.contact.serviceArea,
+  "openingHours": ["Mo-Fr 07:00-18:00", "Sa 08:00-15:00"],
+  "priceRange": "$$",
+  "hasCredential": ["Arizona ROC License #318204", "EPA Section 608 Certification", "NATE Certification"]
+};
+
+const breadcrumbItems = [{ name: "Home", url: siteUrl }];
+if (page === 'services') breadcrumbItems.push({ name: "Services", url: `${siteUrl}/services` });
+if (page === 'about') breadcrumbItems.push({ name: "About", url: `${siteUrl}/about` });
+if (page === 'contact') breadcrumbItems.push({ name: "Contact", url: `${siteUrl}/contact` });
+
+const breadcrumbLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": breadcrumbItems.map((item, i) => ({
+    "@type": "ListItemElement",
+    "position": i + 1,
+    "name": item.name,
+    "item": item.url
+  }))
+};
+---
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={currentUrl} />
+  {ogImage && <meta property="og:image" content={ogImage} />}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  {ogImage && <meta name="twitter:image" content={ogImage} />}
+
+  <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230B1929'/><text x='50' y='72' font-size='60' font-family='Georgia,serif' font-weight='700' fill='%23E8A020' text-anchor='middle'>${firstLetter}</text></svg>`} />
+
+  <!-- Syne (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+
+  <style is:global>
+    :root {
+      --gold:       #E8A020;
+      --gold-light: #F5B842;
+      --gold-dark:  #C4861A;
+      --navy:       #0B1929;
+      --navy-mid:   #122236;
+      --navy-light: #1A3050;
+      --ink:        #0d1a26;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--ink);
+      background: #fff;
+    }
+
+    p { font-size: 1.0625rem; line-height: 1.7; }
+    .text-sm  { font-size: 0.9375rem !important; }
+    .text-xs  { font-size: 0.8125rem !important; }
+
+    /* ── Gold CTA button ── */
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--navy);
+      font-weight: 700;
+      font-family: 'DM Sans', sans-serif;
+      letter-spacing: 0.03em;
+      transition: background-color 0.2s, box-shadow 0.2s, transform 0.15s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn-gold:hover {
+      background-color: var(--gold-light);
+      box-shadow: 0 6px 30px rgba(232,160,32,0.45);
+      transform: translateY(-2px);
+    }
+
+    /* ── Ghost button ── */
+    .btn-ghost {
+      border: 2px solid rgba(255,255,255,0.3);
+      color: white;
+      font-weight: 600;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-ghost:hover {
+      border-color: var(--gold);
+      background: rgba(232,160,32,0.1);
+    }
+
+    /* ── Section label ── */
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ── Grain texture overlay ── */
+    .grain::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      background-size: 256px;
+      opacity: 0.035;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .grain { position: relative; }
+    .grain > * { position: relative; z-index: 2; }
+
+    /* ── Gold headline glow ── */
+    .hero-glow {
+      text-shadow:
+        0 0 60px rgba(232,160,32,0.65),
+        0 0 120px rgba(232,160,32,0.3),
+        0 2px 4px rgba(0,0,0,0.6);
+    }
+
+    /* ── Scroll-reveal (CSS only) ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ── Count-up numbers ── */
+    .count-up { font-variant-numeric: tabular-nums; }
+
+    /* ── Nav scroll state ── */
+    #main-nav {
+      transition: background 0.3s, border-color 0.3s, backdrop-filter 0.3s;
+    }
+    #main-nav.nav-scrolled {
+      background: rgba(11,25,41,0.97) !important;
+      border-bottom: 1px solid rgba(232,160,32,0.18) !important;
+      backdrop-filter: blur(12px);
+    }
+
+    /* ── Hero heights ── */
+    .home-hero {
+      height: 62vh;
+      min-height: 440px;
+    }
+    .site-hero-inner {
+      height: 62vh;
+      min-height: 340px;
+      max-height: 520px;
+    }
+    @media (max-width: 768px) {
+      .home-hero {
+        height: 55vmax;
+        min-height: 340px;
+        max-height: 520px;
+      }
+      .site-hero-inner {
+        height: 55vmax;
+        min-height: 280px;
+        max-height: 420px;
+      }
+    }
+
+    /* ── Scroll bounce ── */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0) translateX(-50%); }
+      50%       { transform: translateY(8px) translateX(-50%); }
+    }
+    .scroll-bounce { animation: bounce 2.2s ease-in-out infinite; }
+
+    /* ── Service list row hover ── */
+    .service-row {
+      transition: padding-left 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+    .service-row:hover {
+      padding-left: 2rem;
+      border-color: var(--gold) !important;
+      background: #fefbf3;
+    }
+    .service-row:hover .service-arrow {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .service-arrow {
+      opacity: 0;
+      transform: translateX(-8px);
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    /* ── Mobile sticky CTA ── */
+    @keyframes slideUp {
+      from { transform: translateY(100%); }
+      to   { transform: translateY(0); }
+    }
+    .sticky-cta-animate { animation: slideUp 0.35s ease-out; }
+
+    /* ── Testimonial CSS-only scroll snap ── */
+    .testimonial-track {
+      display: flex;
+      overflow-x: scroll;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 1.5rem;
+      padding-bottom: 1rem;
+    }
+    .testimonial-track::-webkit-scrollbar { display: none; }
+    .testimonial-slide {
+      flex: 0 0 100%;
+      scroll-snap-align: start;
+    }
+    @media (min-width: 768px) {
+      .testimonial-slide { flex: 0 0 calc(50% - 0.75rem); }
+    }
+    @media (min-width: 1024px) {
+      .testimonial-slide { flex: 0 0 calc(33.333% - 1rem); }
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <Nav />
+  <main><slot /></main>
+  <Footer />
+
+  <!-- Mobile Sticky CTA -->
+  <div id="mobile-sticky-cta" class="fixed bottom-0 left-0 right-0 z-40 p-3 text-center md:hidden hidden sticky-cta-animate" style="background-color: var(--gold);">
+    <a href={content.contact.phoneClick} class="flex items-center justify-center gap-2 font-bold text-lg" style="color: var(--navy);">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+      </svg>
+      Call {content.contact.phoneDisplay}
+    </a>
+  </div>
+
+  <script is:inline>
+    /* ── Mobile sticky ── */
+    (function () {
+      var cta = document.getElementById('mobile-sticky-cta');
+      if (!cta) return;
+      var shown = false;
+      window.addEventListener('scroll', function () {
+        if (!shown && window.scrollY > 300) { cta.classList.remove('hidden'); shown = true; }
+      }, { passive: true });
+    })();
+
+    /* ── Scroll-reveal IntersectionObserver ── */
+    (function () {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      });
+    })();
+
+    /* ── Animated counter ── */
+    (function () {
+      var ran = false;
+      var io2 = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && !ran) {
+            ran = true;
+            document.querySelectorAll('[data-count]').forEach(function (el) {
+              var target = el.getAttribute('data-count');
+              var num = parseInt(target);
+              if (isNaN(num)) { el.textContent = target; return; }
+              var hasPlusSign = target.includes('+');
+              var dur = 1600, start = null;
+              function step(ts) {
+                if (!start) start = ts;
+                var p = Math.min((ts - start) / dur, 1);
+                var ease = 1 - Math.pow(1 - p, 3);
+                el.textContent = Math.floor(ease * num) + (hasPlusSign ? '+' : '');
+                if (p < 1) requestAnimationFrame(step);
+                else el.textContent = target;
+              }
+              requestAnimationFrame(step);
+            });
+          }
+        });
+      }, { threshold: 0.3 });
+      document.addEventListener('DOMContentLoaded', function () {
+        var el = document.querySelector('[data-count]');
+        if (el) { var sec = el.closest('section') || el; io2.observe(sec); }
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import ContactForm from '../components/ContactForm.astro';
+import ContactInfo from '../components/ContactInfo.astro';
+import MapEmbed from '../components/MapEmbed.astro';
+import content from '../data/content.json';
+
+const h = content.heroes.contact;
+---
+
+<Layout
+  title={content.seo.contact.title}
+  description={content.seo.contact.description}
+  page="contact"
+>
+  <Hero
+    headline={h.headline}
+    subheadline={h.subheadline}
+    image={h.image}
+    tall={false}
+  />
+  <div class="grid grid-cols-1 lg:grid-cols-2">
+    <ContactForm />
+    <ContactInfo />
+  </div>
+  <MapEmbed />
+</Layout>

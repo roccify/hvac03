@@ -1,0 +1,24 @@
+---
+import content from '../data/content.json';
+const { team } = content.about;
+---
+<section class="py-14 md:py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+    <div class="section-label text-gray-400 mb-4 reveal">The People</div>
+    <h2 class="font-display leading-none mb-10 reveal reveal-delay-1" style="font-size: clamp(2.8rem, 5vw, 4.5rem); font-weight: 800; letter-spacing: -0.02em;">
+      {team.headline}
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-gray-200">
+      {team.members.map((m, i) => (
+        <div class={`bg-white p-8 group hover:bg-amber-50 transition-colors reveal reveal-delay-${i+1}`}>
+          <div class="w-12 h-12 flex items-center justify-center font-display text-xl font-bold mb-5 flex-shrink-0" style="background: var(--navy); color: var(--gold);">
+            {m.name.charAt(0)}
+          </div>
+          <h3 class="font-display text-gray-900 mb-1" style="font-size: 1.2rem; font-weight: 700;">{m.name}</h3>
+          <div class="text-xs font-bold uppercase tracking-wider mb-4" style="color: var(--gold);">{m.role}</div>
+          <p class="text-gray-500 text-sm leading-relaxed">{m.bio}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

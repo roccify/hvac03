@@ -1,0 +1,47 @@
+---
+import content from '../data/content.json';
+const cta = content.ctaBanner;
+---
+
+<!-- CTA: pure CSS Arizona sunset gradient, fixed 320px, zero image dependency -->
+<section class="relative overflow-hidden" style="height: 320px; max-height: 320px; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 30%, #2D1E0A 65%, #3D2408 100%);">
+
+  <!-- Warm glow: desert heat bottom-right -->
+  <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 85% 80%, rgba(232,160,32,0.3) 0%, transparent 55%);"></div>
+  <!-- Cool glow: AC cold top-left -->
+  <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse at 5% 20%, rgba(99,179,237,0.08) 0%, transparent 45%);"></div>
+
+  <!-- Geometric accent lines (diagonal) -->
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
+    <div class="absolute top-0 bottom-0" style="right: 28%; width: 1px; background: linear-gradient(to bottom, transparent 0%, rgba(232,160,32,0.25) 50%, transparent 100%); transform: skewX(-12deg);"></div>
+    <div class="absolute top-0 bottom-0" style="right: 24%; width: 1px; background: linear-gradient(to bottom, transparent 0%, rgba(232,160,32,0.12) 50%, transparent 100%); transform: skewX(-12deg);"></div>
+  </div>
+
+  <!-- Top + bottom gold hairlines -->
+  <div class="absolute top-0 left-0 right-0 h-px" style="background: linear-gradient(to right, var(--gold), transparent 70%);"></div>
+  <div class="absolute bottom-0 left-0 right-0 h-px" style="background: linear-gradient(to right, var(--gold), transparent 70%);"></div>
+
+  <!-- Left accent bar -->
+  <div class="absolute left-0 top-0 bottom-0 w-1.5" style="background: var(--gold);"></div>
+
+  <div class="absolute inset-0 flex items-center z-10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full">
+      <div class="max-w-3xl">
+        <div class="section-label mb-4" style="color: rgba(232,160,32,0.7);">Get Started Today</div>
+        <h2 class="font-display text-white leading-none mb-4" style="font-size: clamp(2rem, 4.5vw, 3.8rem); font-weight: 800; letter-spacing: -0.02em;">
+          {cta.headline}
+        </h2>
+        <p class="text-gray-400 mb-6 max-w-xl text-sm">{cta.subheadline}</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href={cta.ctaPrimary.href} class="btn-gold inline-flex items-center justify-center px-7 py-3.5 font-bold text-sm tracking-wide">
+            {cta.ctaPrimary.label}
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <a href={cta.ctaSecondary.href} class="btn-ghost inline-flex items-center justify-center px-7 py-3.5 font-bold text-sm">
+            {cta.ctaSecondary.label}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

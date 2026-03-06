@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import AboutStory from '../components/AboutStory.astro';
+import AboutTeam from '../components/AboutTeam.astro';
+import AboutCredentials from '../components/AboutCredentials.astro';
+import AboutFacts from '../components/AboutFacts.astro';
+import CTA from '../components/CTA.astro';
+import content from '../data/content.json';
+
+const h = content.heroes.about;
+---
+
+<Layout
+  title={content.seo.about.title}
+  description={content.seo.about.description}
+  page="about"
+>
+  <Hero
+    headline={h.headline}
+    subheadline={h.subheadline}
+    image={h.image}
+    tall={false}
+  />
+  <AboutStory />
+  <AboutTeam />
+  <AboutCredentials />
+  <AboutFacts />
+  <CTA />
+</Layout>
